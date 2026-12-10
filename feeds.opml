@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Awesome AI &amp; Engineering RSS (Verified Curated Feeds)</title>
+    <dateCreated>Thu, 10 Dec 2026 09:20:00 GMT</dateCreated>
+    <docs>https://rss.morefreeze.top/packs</docs>
+  </head>
+  <body>
+    <outline text="中文科技与周刊" title="中文科技与周刊">
+      <outline type="rss" text="阮一峰的网络日志" title="阮一峰的网络日志" xmlUrl="https://www.ruanyifeng.com/blog/atom.xml" description="科技爱好者周刊与深度随笔" />
+      <outline type="rss" text="宝玉的分享" title="宝玉的分享" xmlUrl="https://baoyu.io/feed.xml" description="硅谷 AI 与软件工程一手长文译介" />
+      <outline type="rss" text="少数派" title="少数派" xmlUrl="https://sspai.com/feed" description="数字生活与效率工具实践" />
+      <outline type="rss" text="Solidot" title="Solidot" xmlUrl="https://www.solidot.org/index.rss" description="科技新闻与开源动态" />
+    </outline>
+    <outline text="AI 与工程前沿" title="AI 与工程前沿">
+      <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" description="OpenAI 官方发布与模型动态" />
+      <outline type="rss" text="Lil’Log" title="Lil’Log" xmlUrl="https://lilianweng.github.io/index.xml" description="机器学习与 AI Agent 硬核长文" />
+      <outline type="rss" text="The GitHub Blog" title="The GitHub Blog" xmlUrl="https://github.blog/feed/" description="工程实践与开发者工具演进" />
+      <outline type="rss" text="量子位" title="量子位" xmlUrl="https://www.qbitai.com/feed" description="中文 AI 业界与研究动态" />
+    </outline>
+    <outline text="独立开发与产品思考" title="独立开发与产品思考">
+      <outline type="rss" text="Hacker News" title="Hacker News" xmlUrl="https://news.ycombinator.com/rss" description="全球开发者与创业者每日讨论" />
+      <outline type="rss" text="Lenny’s Newsletter" title="Lenny’s Newsletter" xmlUrl="https://www.lennysnewsletter.com/feed" description="顶级产品增长与创业实战方法" />
+      <outline type="rss" text="selfh.st" title="selfh.st" xmlUrl="https://selfh.st/rss/" description="自托管应用与开源软件精选" />
+      <outline type="rss" text="Smashing Magazine" title="Smashing Magazine" xmlUrl="https://www.smashingmagazine.com/feed/" description="Web 产品、设计与前端体验" />
+    </outline>
+    <outline text="硅谷 AI 深度洞察" title="硅谷 AI 深度洞察">
+      <outline type="rss" text="One Useful Thing" title="One Useful Thing" xmlUrl="https://www.oneusefulthing.org/feed" description="Ethan Mollick 的 AI 实用研究与解读" />
+      <outline type="rss" text="Last Week in AI" title="Last Week in AI" xmlUrl="https://lastweekin.ai/feed" description="每周全球 AI 进展精选汇总" />
+      <outline type="rss" text="Platformer" title="Platformer" xmlUrl="https://www.platformer.news/feed" description="硅谷科技公司与 AI 产业观察" />
+      <outline type="rss" text="极客公园" title="极客公园" xmlUrl="https://www.geekpark.net/rss" description="中文科技与 AI 产品趋势" />
+    </outline>
+    <outline text="科学前沿与深度思辨" title="科学前沿与深度思辨">
+      <outline type="rss" text="Nature 最新研究" title="Nature 最新研究" xmlUrl="https://www.nature.com/nature.rss" description="Nature 期刊前沿科学发现与评论" />
+      <outline type="rss" text="Science" title="Science" xmlUrl="https://www.science.org/rss/news_current.xml" description="全球前沿科学研究新闻" />
+      <outline type="rss" text="Aeon" title="Aeon" xmlUrl="https://aeon.co/feed.rss" description="哲学、文化与跨学科深度长文" />
+      <outline type="rss" text="The Honest Broker" title="The Honest Broker" xmlUrl="https://www.honest-broker.com/feed" description="文化、媒介与独立思考专栏" />
+    </outline>
+    <outline text="极客与数字生活" title="极客与数字生活">
+      <outline type="rss" text="MacRumors" title="MacRumors" xmlUrl="https://www.macrumors.com/macrumors.xml" description="Apple 生态产品与软硬件更新" />
+      <outline type="rss" text="书伴" title="书伴" xmlUrl="https://bookfere.com/feed" description="电子书、墨水屏与阅读工具" />
+      <outline type="rss" text="机核" title="机核" xmlUrl="https://www.gcores.com/rss" description="游戏文化、播客与专题故事" />
+      <outline type="rss" text="xkcd" title="xkcd" xmlUrl="https://xkcd.com/rss.xml" description="程序员与科学迷经典极客漫画" />
+    </outline>
+  </body>
+</opml>
