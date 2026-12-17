@@ -5,7 +5,7 @@
 ## 两种使用方式
 
 1. **直接导入任意 RSS 阅读器（零锁定）**：下载本仓库的 [`feeds.opml`](./feeds.opml)，导入 NetNewsWire / Feedly / Inoreader / Folo / Miniflux 等任意标准客户端。
-2. **嫌英文长文太长？用 AI 30 秒中文要点初筛**：在 [RSS Pal 精选订阅合集](https://rss.morefreeze.top/packs?utm_source=github_opml) 免登录直接浏览全部 6 组源，支持一键订阅与自动生成**忠实原文的 30 秒 AI 中文要点**（也可以先在首页[粘贴任意文章链接免登录试读](https://rss.morefreeze.top/#try-now?utm_source=github_opml)）。
+2. **嫌英文长文太长？用 AI 30 秒中文要点初筛**：在 [RSS Pal 精选订阅合集](https://rss.morefreeze.top/packs?utm_source=github_opml) 免登录直接浏览全部 6 组源，支持一键订阅与自动生成**忠实原文的 30 秒 AI 中文要点**（也可以先在首页[粘贴任意文章链接免登录试读](https://rss.morefreeze.top/?utm_source=github_opml#try-now)）。
 
 ---
 
